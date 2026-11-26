@@ -1,0 +1,22 @@
+body{margin:0;background:#000}
+a{color:#ff751f}a:hover{color:#ffa066}
+.cetim{background-color:#000;background-image:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.8)),url(assets/cetim.jpg);background-size:cover;background-position:center}
+.cetim-sm{background-color:#000;background-image:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.88)),url(assets/cetim.jpg);background-size:cover;background-position:center}
+.campo{width:100%;box-sizing:border-box;background:#111;border:1px solid #3a3330;border-radius:10px;color:#fefefe;font:400 15px Poppins,sans-serif;padding:14px 16px;min-height:48px}
+.campo:focus{outline:2px solid #ff751f;outline-offset:1px;border-color:#ff751f}
+.btn:focus-visible,.navlink:focus-visible{outline:2px solid #ff751f;outline-offset:3px}
+.navlink{color:#fefefe;text-decoration:none}.navlink:hover{color:#ff751f}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+*{box-sizing:border-box}
+img{max-width:100%}
+.foto-quem{max-width:497px;min-height:664px}
+@media (max-width:900px){.foto-quem{min-height:0}}
+@media (max-width:720px){
+ h1{font-size:40px!important}
+ h2{font-size:34px!important}
+ section{padding-top:72px!important;padding-bottom:72px!important}
+ header nav{gap:14px!important;font-size:13px!important}
+ form{padding:24px!important}
+ .foto-quem img,#topo img,#onde-estamos img{height:360px!important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
